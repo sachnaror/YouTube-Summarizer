@@ -1,0 +1,6 @@
+Flask
+Gunicorn
+google-generativeai
+python-dotenv
+youtube-transcript-api
+Flask-Cors

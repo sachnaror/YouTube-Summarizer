@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output and caches
+dist/
+.parcel-cache/
+.netlify/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python backend/local virtual environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
+
+cookies.txt
+*.cookies.txt

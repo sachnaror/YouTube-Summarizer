@@ -1,0 +1,27 @@
+{
+  "name": "youtube-summarizer",
+  "version": "1.0.0",
+  "description": "youtube video summary using openai model",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html --no-cache"
+  },
+  "author": "Sachin Arora [ schnaror@gmail.com ]",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "core-js": "^3.34.0",
+    "parcel": "^2.10.3",
+    "regenerator-runtime": "^0.14.1",
+    "youtube-dl-exec": "^3.1.7",
+    "youtube-meta-data": "^0.1.6"
+  },
+  "devDependencies": {
+    "buffer": "^6.0.3",
+    "events": "^3.3.0",
+    "https-browserify": "^1.0.0",
+    "process": "^0.11.10",
+    "stream-http": "^3.2.0",
+    "url": "^0.11.3"
+  }
+}
